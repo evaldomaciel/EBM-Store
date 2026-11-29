@@ -1,6 +1,6 @@
 # Guitarra SX SST57 Vintage Series - Strato sunburst com alma anos 50
 
-**R$ 757.00** · Pix, dinheiro ou cartão em até 4x sem juros
+**R$ 757** · Pix, dinheiro ou cartão em até 4x sem juros
 
 <p align="center">
   <img src="01.jpg" alt="Guitarra SX SST57" width="480">

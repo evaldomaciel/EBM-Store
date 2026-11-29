@@ -1,6 +1,6 @@
 # Caixa de Som Ativa Master Audio W12-250 - alto-falante JBL de 12", Bluetooth e USB
 
-**R$ 717.00** · Pix, dinheiro ou cartão em até 4x sem juros
+**R$ 717** · Pix, dinheiro ou cartão em até 4x sem juros
 
 <p align="center">
   <img src="photo_2026-11-29_13-07-12.jpg" alt="Caixa Ativa Master Audio W12-250" width="480">
