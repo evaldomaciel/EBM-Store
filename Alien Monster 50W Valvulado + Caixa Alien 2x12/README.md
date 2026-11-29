@@ -3,7 +3,7 @@
 **R$ 5.500** · Pix, dinheiro ou cartão em até 4x sem juros
 
 <p align="center">
-  <img src="667660554986876.webp" alt="Cabeçote Alien Monster 50W + Caixa Alien 2x12" width="480">
+  <img src="photo_2026-11-29_15-44-20.jpg" alt="Cabeçote Alien Monster 50W + Caixa Alien 2x12" width="480">
 </p>
 
 Para quem procura timbre de verdade: um cabeçote **100% valvulado** feito à mão no Brasil, com a resposta dinâmica que só válvula entrega, acompanhado da caixa Alien 2x12. É o set completo, pronto para ensaio, estúdio e palco.

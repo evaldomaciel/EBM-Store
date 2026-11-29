@@ -17,7 +17,7 @@ Clique em um item para ver todas as fotos, detalhes e condições.
 
 | | Item | Valor |
 |:-:|---|--:|
-| <img src="Alien%20Monster%2050W%20Valvulado%20+%20Caixa%20Alien%202x12/667660554986876.webp" width="120"> | **[Cabeçote Alien Monster 50W Valvulado + Caixa Alien 2x12](Alien%20Monster%2050W%20Valvulado%20+%20Caixa%20Alien%202x12/README.md)**<br>100% valvulado, handmade nacional, 2 canais e FX Loop | **R$ 5.500** |
+| <img src="Alien%20Monster%2050W%20Valvulado%20+%20Caixa%20Alien%202x12/photo_2026-11-29_15-44-20.jpg" width="120"> | **[Cabeçote Alien Monster 50W Valvulado + Caixa Alien 2x12](Alien%20Monster%2050W%20Valvulado%20+%20Caixa%20Alien%202x12/README.md)**<br>100% valvulado, handmade nacional, 2 canais e FX Loop | **R$ 5.500** |
 | <img src="Amplificador%20Guitarra%20Meteoro%20Nitrous%20GS-100/460622647492293.webp" width="120"> | **[Amplificador Meteoro Nitrous GS-100](Amplificador%20Guitarra%20Meteoro%20Nitrous%20GS-100/README.md)**<br>100 W, 2 falantes de 10", reverb e footswitch | **R$ 1.297** |
 | <img src="Caixa%20Ativa%20Master%20Audio%20W12-250/photo_2026-11-29_13-07-12.jpg" width="120"> | **[Caixa Ativa Master Audio W12-250](Caixa%20Ativa%20Master%20Audio%20W12-250/README.md)**<br>Alto-falante JBL de 12", Bluetooth e USB | **R$ 717** |
 
