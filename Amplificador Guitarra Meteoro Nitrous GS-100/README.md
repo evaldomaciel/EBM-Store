@@ -1,6 +1,6 @@
 # Amplificador Meteoro Nitrous GS-100 (210-GS) - 100 W, 2 falantes de 10" e footswitch
 
-**R$ 1.100** · Pix, dinheiro ou cartão em até 4x sem juros
+**R$ 1.297** · Pix, dinheiro ou cartão em até 4x sem juros
 
 <p align="center">
   <img src="460622647492293.webp" alt="Amplificador Guitarra Meteoro Nitrous GS-100" width="480">

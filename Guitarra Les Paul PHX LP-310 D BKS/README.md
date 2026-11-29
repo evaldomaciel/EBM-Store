@@ -1,6 +1,6 @@
 # Guitarra Les Paul PHX LP-310 D BKS - tampo flamed, braço colado e muito sustain
 
-**R$ 1.400** · Pix, dinheiro ou cartão em até 4x sem juros
+**R$ 1.390** · Pix, dinheiro ou cartão em até 4x sem juros
 
 <p align="center">
   <img src="01.webp" alt="Guitarra Les Paul PHX LP-310 D BKS" width="480">
